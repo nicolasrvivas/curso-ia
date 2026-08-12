@@ -1,0 +1,16 @@
+ejecucion,usuarios,endpoint,tiempo_respuesta_ms,codigo_estado,exitoso
+1,10,/login,420,200,True
+2,10,/login,510,200,True
+3,25,/login,680,200,True
+4,25,/ofertas,950,200,True
+5,50,/ofertas,1250,200,True
+6,50,/ofertas,1890,500,False
+7,75,/simulacion,1450,200,True
+8,75,/simulacion,1720,200,True
+9,100,/simulacion,2350,504,False
+10,100,/ofertas,2100,200,True
+11,150,/login,1100,200,True
+12,150,/ofertas,2800,500,False
+13,200,/simulacion,3200,504,False
+14,200,/login,1650,200,True
+15,250,/ofertas,4100,504,False
